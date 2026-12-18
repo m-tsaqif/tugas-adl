@@ -1,5 +1,7 @@
 # Strata — Klasterisasi Pola Penjualan Produk (FastDTW)
 
+**Live Dashboard:** https://adl-sales-clustering.streamlit.app/
+
 Dashboard analitik klasterisasi deret waktu penjualan 811 produk selama 52 minggu (`W0`–`W51`) menggunakan jarak **FastDTW** pada tiga representasi (*Data asli*, *Min-Max per produk*, dan *Scale z-score*) serta enam algoritma klasterisasi (**105 konfigurasi model**).
 
 ## Halaman Utama (`app_pages/`)

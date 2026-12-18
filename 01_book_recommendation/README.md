@@ -1,5 +1,7 @@
 # Folio — Analitik & Rekomendasi Buku Hybrid
 
+**Live Dashboard:** https://adl-book-recommendation.streamlit.app/
+
 Dashboard interaktif sistem rekomendasi buku berbasis dataset **Book-Crossing** yang menggabungkan **Collaborative Filtering (SVD)**, **Content-Based Filtering (TF-IDF)**, dan segmentasi pengguna baru (*cold-start*) menggunakan **K-Prototypes**.
 
 ## Halaman Utama (`app_pages/`)

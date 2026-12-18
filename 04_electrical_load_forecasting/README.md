@@ -1,5 +1,7 @@
 # Arus — Peramalan Beban Listrik & Cadangan Daya Panama
 
+**Live Dashboard:** https://adl-electrical-load-forecasting.streamlit.app/
+
 Dashboard peramalan beban listrik nasional Panama per jam (2015–2020, 48.024 jam) yang membandingkan **29 model** dari lima kelompok (Statistik & Baseline, Machine Learning, Deep Learning, Foundation Zero-Shot, dan Foundation Fine-Tuned) pada 362 hari uji (244 hari normal dan 118 hari masa pandemi COVID-19).
 
 ## Halaman Utama (`app_pages/`)

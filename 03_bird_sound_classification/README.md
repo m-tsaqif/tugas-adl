@@ -1,6 +1,8 @@
 # Avesonic — Klasifikasi Akustik Spesies Burung Indonesia
 
-Dashboard klasifikasi 10 spesies burung Indonesia dari rekaman audio lapangan **Xeno-Canto** (7.171 klip 3 detik, 16 kHz) menggunakan ekstraktor fitur **BirdNET 2.4** dan pengklasifikasi **Regresi Logistik Terkalibrasi** dengan pembobotan prior wilayah opsional.
+**Live Dashboard:** https://adl-bird-sound-classification.streamlit.app/
+
+Dashboard klasifikasi 10 spesies burung Indonesia dari rekaman audio lapangan **Xeno-Canto** (7.171 klip 3 detik, 16 kHz; arsip korpus tersedia di [Zenodo 18290494](https://zenodo.org/records/18290494)) menggunakan ekstraktor fitur **BirdNET 2.4** dan pengklasifikasi **Regresi Logistik Terkalibrasi** dengan pembobotan prior wilayah opsional.
 
 ## Halaman Utama (`app_pages/`)
 
@@ -23,7 +25,7 @@ Notebook analisis telah dieksekusi penuh dengan sintaks visualisasi eksplisit (5
 
 - `dataset/`:
   - **Dicommit (dipakai runtime dashboard):** `metadata.csv`, `sample_clips/` (30 klip `.wav`, `contoh.json`, `embedding.npy`).
-  - **Gitignored (khusus training ulang notebook):** `raw/burung_indonesia_10spesies/` (7.171 berkas `.wav` dari arsip Google Drive `burung_indonesia_bagian1.zip` & `bagian2.zip`).
+  - **Gitignored (khusus training ulang notebook):** `raw/burung_indonesia_10spesies/` (7.171 berkas `.wav` yang dapat diunduh dari [Zenodo 18290494](https://zenodo.org/records/18290494)).
 - `model/`: `model_birdnet_lr.npz`, `hasil.json`, serta `birdnet/` *(model TFLite BirdNET 2.4 yang diunduh otomatis saat inferensi unggahan audio, gitignored)*.
 - `notebook/`: `analysis_bird_sound_classification.ipynb` (memanggil helper di `utils/analysis_helpers.py` & `utils/audio_engine.py` dengan pola `load_or_train` & `USE_GPU = True`).
 - `output/`: 5 grafik PNG (`avesonic_eda_species_snr.png`, `avesonic_eda_geo_regions.png`, `avesonic_acoustic_spectrogram_dtw.png`, `avesonic_eval_methods_cv_windows.png`, `avesonic_confusion_calibration_predict.png`) dan 3 ringkasan CSV/JSON.

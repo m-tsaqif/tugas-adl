@@ -4,12 +4,12 @@ Repositori terpadu yang menyatukan empat dashboard analitik berbasis **Streamlit
 
 ## Daftar Dashboard
 
-| Folder | Brand & Judul | Sorotan Analitik (Hasil Notebook Aktual) | Dokumentasi |
-| :--- | :--- | :--- | :--- |
-| `01_book_recommendation/` | **Folio** — Analitik & Rekomendasi Buku Hybrid | SVD (`RMSE 1,535`) + TF-IDF Hybrid ($\alpha = 0,1$, `NDCG@10 = 0,2242`) + K-Prototypes Cold-Start | [README Folio](01_book_recommendation/README.md) |
-| `02_product_sales_clustering/` | **Strata** — Klasterisasi Pola Penjualan Produk | 105 Model FastDTW · Terbaik Data asli: `K-Means K=3` (`Silhouette 0,6857`, `ARI = 0,993`) | [README Strata](02_product_sales_clustering/README.md) |
-| `03_bird_sound_classification/` | **Avesonic** — Klasifikasi Akustik Spesies Burung | 7.171 klip WAV · `BirdNET 2.4 + LR` (`Macro-F1 0,8217`, rekaman `89,4%`, kalibrasi $T=0,700$) | [README Avesonic](03_bird_sound_classification/README.md) |
-| `04_electrical_load_forecasting/` | **Arus** — Peramalan Beban Listrik & Cadangan Daya | Benchmark 29 Model · Juara `Chronos-2 +kalender` (`MAPE 3,10%`, COVID `2,89%`, cadangan `6,0%`) | [README Arus](04_electrical_load_forecasting/README.md) |
+| Folder | Brand & Judul | Sorotan Analitik (Hasil Notebook Aktual) | Live Dashboard | Dokumentasi |
+| :--- | :--- | :--- | :--- | :--- |
+| `01_book_recommendation/` | **Folio** — Analitik & Rekomendasi Buku Hybrid | SVD (`RMSE 1,535`) + TF-IDF Hybrid ($\alpha = 0,1$, `NDCG@10 = 0,2242`) + K-Prototypes Cold-Start | [Buka Folio](https://adl-book-recommendation.streamlit.app/) | [README Folio](01_book_recommendation/README.md) |
+| `02_product_sales_clustering/` | **Strata** — Klasterisasi Pola Penjualan Produk | 105 Model FastDTW · Terbaik Data asli: `K-Means K=3` (`Silhouette 0,6857`, `ARI = 0,993`) | [Buka Strata](https://adl-sales-clustering.streamlit.app/) | [README Strata](02_product_sales_clustering/README.md) |
+| `03_bird_sound_classification/` | **Avesonic** — Klasifikasi Akustik Spesies Burung | 7.171 klip WAV · `BirdNET 2.4 + LR` (`Macro-F1 0,8217`, rekaman `89,4%`, kalibrasi $T=0,700$) | [Buka Avesonic](https://adl-bird-sound-classification.streamlit.app/) | [README Avesonic](03_bird_sound_classification/README.md) |
+| `04_electrical_load_forecasting/` | **Arus** — Peramalan Beban Listrik & Cadangan Daya | Benchmark 29 Model · Juara `Chronos-2 +kalender` (`MAPE 3,10%`, COVID `2,89%`, cadangan `6,0%`) | [Buka Arus](https://adl-electrical-load-forecasting.streamlit.app/) | [README Arus](04_electrical_load_forecasting/README.md) |
 
 ## Struktur Repositori
 
@@ -45,7 +45,7 @@ Setiap folder dashboard mengikuti konvensi modular yang identik:
 | :--- | :--- | :--- |
 | **01 · Folio** | `model_ratings.pkl`, `candidate_books.pkl`, `book_stats.csv`, `eda_books.csv`, `popular_books.csv`, `cluster_users.csv`, `eda_summary.json` | `BX-Books.csv`, `BX-Book-Ratings.csv`, `BX-Users.csv` |
 | **02 · Strata** | *(Dashboard memuat matriks & 105 run langsung dari `model/model_results.json`)* | `sales.csv` |
-| **03 · Avesonic** | `metadata.csv`, `sample_clips/` (30 klip `.wav`, `contoh.json`, `embedding.npy`) | `dataset/raw/` (7.171 klip WAV korpus penuh) & `model/birdnet/` |
+| **03 · Avesonic** | `metadata.csv`, `sample_clips/` (30 klip `.wav`, `contoh.json`, `embedding.npy`) | `dataset/raw/` (7.171 klip WAV korpus penuh dari [Zenodo 18290494](https://zenodo.org/records/18290494)) & `model/birdnet/` |
 | **04 · Arus** | `beban.parquet`, `studi.csv`, `kontaminasi.csv`, `info.json` | *(Semua berkas dataset ringan dan dipakai runtime)* |
 
 ## Instalasi & Penyiapan Environment (`.venv`)
