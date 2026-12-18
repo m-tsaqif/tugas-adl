@@ -1,0 +1,41 @@
+[theme]
+base = "light"
+font = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap"
+headingFont = "'Plus Jakarta Sans':https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@600;700;800&display=swap"
+codeFont = "'JetBrains Mono':https://fonts.googleapis.com/css2?family=JetBrains+Mono:wght@400;500&display=swap"
+baseFontSize = 15
+baseRadius = "0.75rem"
+buttonRadius = "0.625rem"
+metricValueFontSize = "1.95rem"
+metricValueFontWeight = 700
+paddingTop = "1.25rem"
+paddingBottom = "2.5rem"
+linkUnderline = false
+showSidebarBorder = true
+
+primaryColor = "#1F6347"
+backgroundColor = "#FAFBFA"
+secondaryBackgroundColor = "#F5F1E6"
+textColor = "#0F241B"
+borderColor = "#D8E0D7"
+linkColor = "#1A593F"
+codeBackgroundColor = "#EFEBE0"
+codeTextColor = "#123526"
+dataframeHeaderBackgroundColor = "#EFEBE0"
+dataframeHeaderTextColor = "#0F241B"
+dataframeBorderColor = "#D8E0D7"
+chartCategoricalColors = ["#1F6347", "#9E7622", "#1F6E6D", "#4F7552", "#8C4A43", "#3B5E82"]
+chartSequentialColors = ["#F4F7F4", "#DDEAE1", "#C2DBC9", "#A1C9AF", "#7EB493", "#5A9D77", "#3B845D", "#256B49", "#175036", "#0E3524"]
+
+[theme.sidebar]
+primaryColor = "#2A7A58"
+backgroundColor = "#133124"
+secondaryBackgroundColor = "#1D4534"
+textColor = "#FFFFFF"
+borderColor = "#285340"
+linkColor = "#F0D796"
+codeBackgroundColor = "#1B3F30"
+codeTextColor = "#FFFFFF"
+
+[browser]
+gatherUsageStats = false

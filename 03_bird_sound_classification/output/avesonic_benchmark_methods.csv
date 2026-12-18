@@ -1,0 +1,8 @@
+Metode,Keluarga,Macro_F1_Uji,CI_Lo,CI_Hi,Akurasi_Klip,Akurasi_Rekaman,CV_Sesi,CV_Perekam_Baru
+Fusi BirdNET + Perch + regresi logistik,Model suara burung terlatih,0.8295,0.7829019885611815,0.8663733095741258,0.8419,0.912,0.8737,0.8101
+Embedding Perch v2 + regresi logistik,Model suara burung terlatih,0.829,0.7845788365911188,0.862681337068844,0.8384,0.9074,0.8653,0.7935
+Embedding BirdNET 2.4 + regresi logistik,Model suara burung terlatih,0.8217,0.7764520604656148,0.8579174806810641,0.8321,0.8935,0.8562,0.7915
+Fitur ringkasan + regresi logistik,Fitur buatan tangan,0.6306,0.5772749058729689,0.672789406665217,0.6394,0.7361,0.6855,0.599
+CNN pada spektrogram,Jaringan saraf dari nol,0.6303,0.5660042246753362,0.6853424294123368,0.6501,0.713,,
+MFCC + DTW,Pencocokan pola,0.5338,0.4799629658638564,0.580092867448957,0.571,0.6574,,
+Jarak Euclid,Pencocokan pola,0.49,0.4350156918184195,0.5345353799320629,0.5346,0.5972,,

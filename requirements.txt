@@ -1,0 +1,34 @@
+# Core dashboard & visualization
+streamlit>=1.68.0
+plotly>=6.0.0
+matplotlib>=3.9.0
+
+# Data & numerical stack
+pandas>=2.2.0,<3.0
+numpy>=2.0.0,<2.5
+scipy>=1.14.0
+pyarrow>=17.0.0
+openpyxl>=3.1.0
+joblib>=1.4.0
+
+# Machine learning, recommendation, clustering & time-series
+scikit-learn>=1.5.0
+scikit-surprise>=1.1.4
+kmodes>=0.12.2
+numba>=0.60.0
+lightgbm>=4.5.0
+statsmodels>=0.14.0
+
+# Audio & bird sound inference
+soundfile>=0.13.0
+pillow>=10.4.0
+ai-edge-litert>=2.0.0
+
+# Notebook support
+ipykernel>=6.29.0
+nbformat>=5.10.0
+
+# Optional GPU & Foundation Forecasting stack (for PC with NVIDIA RTX GPU):
+# pip install torch --index-url https://download.pytorch.org/whl/cu124
+# chronos-forecasting>=2.0
+# xgboost>=2.1.0

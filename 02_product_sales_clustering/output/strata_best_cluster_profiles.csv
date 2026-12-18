@@ -1,0 +1,4 @@
+Cluster,Persona,Tren,Rekomendasi,Jumlah_Produk,Proporsi_%,Total_Penjualan,Porsi_Volume_%,Rata2_Mingguan,Median_Minggu_Nol,CV_Profil,Perubahan_13mg_%,Produk_Representatif,Rata2_Jarak_ke_Pusat
+0,Aktif & konsisten,Tren melemah,Evaluasi ulang reorder point dan tahan penambahan stok berlebih.,124,15.289765721331689,215088.0,57.3129364992659,33.35732009925558,0.0,0.11635968606116934,-16.15612481906622,P28,31.424009677419356
+1,Fluktuatif,Tren menguat,Tinjau peningkatan permintaan dan sesuaikan safety stock bertahap.,488,60.17262638717632,41693.0,11.109630762589697,1.6430091424968474,27.5,0.1775349921549493,20.012321593592766,P450,9.276472950819674
+2,Aktif & konsisten,Tren melemah,Evaluasi ulang reorder point dan tahan penambahan stok berlebih.,199,24.537607891491987,118506.0,31.577432738144406,11.452068032470043,0.0,0.1364165976926713,-10.293559407819803,P547,22.228955778894473

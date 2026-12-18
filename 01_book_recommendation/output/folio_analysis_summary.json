@@ -1,0 +1,10 @@
+{
+  "n_model_users": 3140,
+  "n_model_books": 2514,
+  "n_model_ratings": 51311,
+  "best_alpha": 0.1,
+  "saved_figures": [
+    "folio_rating_distribution.png",
+    "folio_alpha_evaluation.png"
+  ]
+}

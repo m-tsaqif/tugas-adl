@@ -1,0 +1,38 @@
+# Python & virtual environments
+.venv/
+venv/
+__pycache__/
+*.py[cod]
+*$py.class
+.pytest_cache/
+.mypy_cache/
+
+# Jupyter & notebook checkpoints
+.ipynb_checkpoints/
+
+# Offline/raw training datasets NOT required at dashboard runtime
+# (Runtime datasets needed by Streamlit apps remain tracked in Git)
+BX-*.csv
+01_book_recommendation/dataset/BX-Books.csv
+01_book_recommendation/dataset/BX-Book-Ratings.csv
+01_book_recommendation/dataset/BX-Users.csv
+02_product_sales_clustering/dataset/sales.csv
+03_bird_sound_classification/dataset/raw/
+
+# Large auto-downloaded or cached artifacts
+03_bird_sound_classification/model/birdnet/
+*/cache/
+*.tmp
+*.log
+
+# Environment & secrets
+.env
+.env.local
+.streamlit/secrets.toml
+
+# OS & IDE files
+.DS_Store
+Thumbs.db
+desktop.ini
+.vscode/
+.idea/
